@@ -1,210 +1,176 @@
 <div align="center">
 
-<img src="banner.svg" alt="Nandini Boda, Data Analyst, BI and Data Automation" width="100%" />
+<img src="assets/banner.svg" alt="Nandhini Boda. Data Analyst, Business Intelligence, Data Automation. From Fragmented Data to Actionable Insights." width="100%">
 
-<a href="https://github.com/Nandini-Boda">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=40&lines=From+Fragmented+Data+to+Actionable+Insights;Data+Analyst+%C2%B7+BI+%C2%B7+Data+Automation+%C2%B7+Data+Warehousing;Building+the+bridge+between+operational+data+and+business+intelligence" alt="From Fragmented Data to Actionable Insights. Data Analyst, BI, Data Automation, Data Warehousing." />
-</a>
+I build the bridge between fragmented operational data, reliable data infrastructure,<br>business intelligence and practical business applications.
 
-<br />
+**Data Analyst at Skyla Hospitality** · Hyderabad, India
 
-**Hyderabad, India** &nbsp;|&nbsp; Data Analyst at Skyla Hospitality
-
-<br />
-
-<a href="https://www.linkedin.com/in/nandini-boda-24414a367/"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1F3A&color=0B1F3A" alt="LinkedIn" /></a>
-<a href="https://boda-nandini-portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-0B1F3A?style=for-the-badge&labelColor=14B8A6&color=0B1F3A" alt="Portfolio" /></a>
+[**Portfolio**](https://boda-nandini-portfolio.lovable.app/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/nandini-boda-24414a367) &nbsp;·&nbsp; [**Repositories**](https://github.com/Nandini-Boda?tab=repositories)
 
 </div>
 
-<br />
+## About Me
 
-## About
+Data Analyst with about 1.5 years in hospitality operations. I helped set up departmental reporting, took ownership of analytics delivery, then built a BigQuery warehouse with automated ingestion and the business applications around it.
 
-I joined Skyla Hospitality as one of its first dedicated Data Analysts, in an organization with no analytics function, KPI framework or consistent reporting. With a senior colleague I helped build that foundation, then took ownership of analytics delivery, moved reporting from spreadsheets to a **BigQuery** warehouse with automated ingestion, and built the database-connected dashboards and internal applications that make reliable reporting possible.
+I work mainly with **SQL, BigQuery, Apps Script and BI dashboards**, turning scattered operational data into reporting that people can rely on.
 
-**I progressed from building reports to building the data systems and business applications behind them.**
+## Core Capabilities
 
----
+**Data Analytics**<br>
+SQL · KPI design · Business reporting · Trend analysis · Data validation · Operational analytics
 
-## Skills and How I Use Them
+**Data Warehousing**<br>
+Google BigQuery · Reporting data models · Analytical queries · Source-to-warehouse workflows
 
-| Area | Tools and methods | What I use them for |
-| :-- | :-- | :-- |
-| **SQL and analytics** | SQL, joins and aggregations, subqueries, window functions, KPI design and calculation, data validation, trend analysis | Turning raw records into trustworthy KPIs |
-| **Data warehousing** | Google BigQuery, reporting data models, analytical queries, source-to-warehouse workflows | One reliable reporting layer for every department |
-| **Data automation** | Google Apps Script, API integration, automated ingestion, full-refresh and incremental loading | Replacing manual data handling |
-| **Business intelligence** | Database-connected dashboards, interactive dashboard applications, KPI and executive reporting, Looker Studio | Management visibility and performance monitoring |
-| **Application development** | Claude Code, Lovable, GitHub, Vercel, Progressive Web Apps | AI-assisted development of operational tools. They support my analysis; they do not replace it |
-| **Supporting** | Excel, Google Cloud Platform | Analysis and hosting |
+**Data Automation**<br>
+Google Apps Script · REST API integration · Automated ingestion · Full-refresh and incremental loading
 
-<sub>Currently developing: Power BI. Currently learning: Python.</sub>
+**Business Intelligence**<br>
+Database-connected dashboards · Interactive dashboard applications · Executive reporting · Performance monitoring
 
----
+**Application Development**<br>
+Claude Code · Lovable · GitHub · Vercel · Progressive Web Apps
 
-## My Journey at Skyla Hospitality
+**Supporting Tools**<br>
+Excel · Google Sheets · Google Cloud Platform
 
-<div align="center">
+## Professional Journey
 
-| 01 · Foundation | 02 · Ownership | 03 · Transformation | 04 · Intelligence |
-| :-: | :-: | :-: | :-: |
-| Jul to Dec 2025 | Dec 2025 to Apr 2026 | Apr to Oct 2026 | Oct 2026 to now |
-| KPI frameworks and the first dashboards | Independent delivery and intern training | BigQuery, automated ingestion, connected dashboards | ERP applications and standardized processes |
+**Foundation → Ownership → Transformation → Intelligence**
 
-</div>
+### 01 · Foundation: Building Analytics Foundations
+<sub>JUL 2025 – DEC 2025</sub>
 
-<table>
-  <tr>
-    <td width="80" align="center" valign="top"><h1>01</h1></td>
-    <td valign="top">
-      <h3>Building the analytics foundation &nbsp;<sub>Jul to Dec 2025</sub></h3>
-      <b>Problem:</b> no dedicated analytics function, structured KPI framework or consistent departmental reporting.<br />
-      <b>Contribution:</b> as one of the first two analysts, I worked with a senior Data Analyst, and under their guidance, to identify data sources, gather and organize operational data, define reporting requirements, establish initial KPI frameworks and set up regular reporting.<br />
-      <b>Systems:</b> Google Sheets, Looker Studio, Apps Script.<br />
-      <b>Outcome:</b> four departmental dashboards completed together: F&B, Sales, Engineering and Housekeeping. The senior analyst then left, which led to the next stage.
-    </td>
-  </tr>
-  <tr>
-    <td width="80" align="center" valign="top"><h1>02</h1></td>
-    <td valign="top">
-      <h3>Independent ownership &nbsp;<sub>Dec 2025 to Apr 2026</sub></h3>
-      <b>Problem:</b> analytics delivery needed an owner.<br />
-      <b>Contribution:</b> management entrusted me with continuing the work. I trained an intern and independently completed eight dashboards: HR, Finance, Branding & Marketing, Learning & Development, Attendance, Front Office, Procurement and Central Store. I also kept the original four running, with my manager's guidance.<br />
-      <b>Systems:</b> Google Sheets, Looker Studio, Apps Script.<br />
-      <b>Outcome:</b> growth from working under a senior analyst to owning delivery. As data grew, spreadsheets and some dashboards became slow and hard to open reliably.
-    </td>
-  </tr>
-  <tr>
-    <td width="80" align="center" valign="top"><h1>03</h1></td>
-    <td valign="top">
-      <h3>Warehousing, automation and modern BI &nbsp;<sub>Apr to Oct 2026</sub></h3>
-      <b>Problem:</b> the reporting architecture could not scale.<br />
-      <b>Contribution:</b> with outside guidance from an experienced analytics professional, I learned the concepts and built a centralized BigQuery warehouse, first loading data manually, then automating source-to-warehouse ingestion with Apps Script and APIs for F&B POS, Sales PMS, HRMS and attendance data, using full-refresh and incremental loading. I then moved beyond Looker Studio to database-connected dashboard applications built with Claude and Lovable on BigQuery and SQL. I worked in a two-person team and carried substantial individual implementation.<br />
-      <b>Also:</b> built F&B costing reports from recipe and menu data for F&B, procurement, central store and management, and developed the F&B application (below).<br />
-      <b>Outcome:</b> reporting that is automated, centralized and database-connected.
-    </td>
-  </tr>
-  <tr>
-    <td width="80" align="center" valign="top"><h1>04</h1></td>
-    <td valign="top">
-      <h3>Operational systems and process standardization &nbsp;<sub>Oct 2026 to now</sub></h3>
-      <b>Problem:</b> the roughly 13 Google Forms I had introduced for Housekeeping tracking grew unwieldy, and staff were unsure which form to use.<br />
-      <b>Contribution:</b> developed a consolidated Housekeeping ERP, now deployed across six properties.<br />
-      <b>Direction (in progress, not completed):</b> business insights, automated alerts, exception monitoring, market analysis and more proactive decision support.
-    </td>
-  </tr>
-</table>
+Joined when there was no dedicated analytics function, KPI framework or consistent reporting. With a senior Data Analyst, I gathered requirements and data, set up initial KPIs and reporting routines, and **co-delivered four dashboards**: F&B, Sales, Engineering and Housekeeping (Google Sheets, Looker Studio, Apps Script).
 
----
+### 02 · Ownership: Independent Analytics Delivery
+<sub>DEC 2025 – APR 2026</sub>
+
+Took over delivery after the senior analyst left and trained an analytics intern. **Independently completed eight dashboards**: HR, Finance, Branding & Marketing, Learning & Development, Attendance, Front Office, Procurement and Central Store. Kept the original four running with my manager's guidance.
+
+### 03 · Transformation: Data Warehousing and Automation
+<sub>APR 2026 – OCT 2026</sub>
+
+As spreadsheet reporting slowed, I learned warehousing with external technical guidance and built a centralized **BigQuery** warehouse: manual loads first, then automated ingestion from POS, PMS, HRMS and attendance sources. Working in a two-person team, I carried substantial implementation work on SQL reporting models and database-connected dashboard applications, built with AI-assisted tools. Also delivered F&B recipe and menu costing reports.
+
+### 04 · Intelligence: Operational Systems and Business Applications
+<sub>OCT 2026 – PRESENT</sub>
+
+Consolidating fragmented operational workflows into standardized applications (below).
+
+**Developing next:** exception monitoring, automated alerts, management insights and proactive decision support.
 
 ## Reporting Architecture: Then and Now
 
-**Earlier phase (Stages 01 and 02)**
+**Earlier**
 
 ```mermaid
 flowchart LR
-    A["Departmental data"] --> B["Google Sheets<br/>+ Apps Script"] --> C["Looker Studio<br/>dashboards"]
+    A["Departmental data"] --> B["Sheets +<br>Apps Script"] --> C["Looker Studio<br>reporting"]
 ```
 
-**Current phase (Stages 03 and 04)**
+**Now**
 
 ```mermaid
-flowchart LR
-    A["Operational sources<br/>POS · PMS · HRMS · Attendance"] --> B["Apps Script<br/>+ APIs"]
-    B --> C[("Google BigQuery")]
-    C --> D["SQL and KPI<br/>calculations"]
-    D --> E["Database-connected<br/>BI dashboards"]
-    E --> F["Insights and<br/>management reporting"]
+flowchart TD
+    A["Operational source systems"] --> B["Apps Script and API integration"]
+    B --> C[("BigQuery warehouse")]
+    C --> D["SQL transformations and reporting models"]
+    D --> E["Database-connected BI applications"]
+    E --> F["Business reporting and insights"]
 ```
 
-Loading uses full refresh or incremental loading, in scheduled batches rather than real-time streaming. The dashboards are built with AI-assisted development. They do not include AI-generated insights or predictive models.
+## Featured Projects
 
----
+### 01 · OSS Signal Radar
+<sub>INDEPENDENT PROJECT</sub>
 
-## Highlights
+**Do developer attention and package reuse tell the same story?** A comparison across 14 selected npm and PyPI projects.
 
-- Helped establish the analytics and reporting foundation at Skyla Hospitality
-- Co-delivered the first four departmental dashboards, then independently delivered eight more and trained an intern
-- Built a BigQuery reporting warehouse and automated ingestion workflows
-- Moved from spreadsheet reporting toward database-connected dashboard applications
-- Developed two internal applications used across six properties (below)
-- Helped standardize departmental data collection and operational reporting
+- Collects data from the GitHub and deps.dev APIs, with ingestion run manually through `runIngestion()`
+- Keeps historical snapshots, validates the data and documents the methodology
+- Separates **attention** (GitHub stars) from **reuse** (dependent packages)
 
----
+`Apps Script` `JavaScript` `REST APIs` `Google Sheets` `React` `Vercel`
 
-## Business Applications and Operational Transformation
+[**Repository**](https://github.com/Nandini-Boda/OSS-Signal-Radar) &nbsp;·&nbsp; [**Live demo**](https://oss-signal-radar.vercel.app/) &nbsp;·&nbsp; [**Methodology**](https://github.com/Nandini-Boda/OSS-Signal-Radar/blob/main/docs/methodology.md)
 
-Internal applications developed at work. They are private, so no links or screenshots are shown.
+<a href="https://oss-signal-radar.vercel.app/"><img src="assets/oss-signal-radar.png" alt="OSS Signal Radar project detail page, shown with fictional sample data" width="100%"></a>
+<sub>Screenshot uses fictional sample data.</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>F&B Costing, Consumption and Wastage</h3>
-      <b>Problem:</b> kitchen teams had no easy way to record consumption and wastage, and many were not comfortable with Excel.<br /><br />
-      <b>Solution:</b> a practical application for kitchen teams, so I built a usable tool, not another dashboard.<br /><br />
-      <b>Reach:</b> six properties, 30+ team members.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Housekeeping ERP</h3>
-      <b>Problem:</b> fragmented tracking across about 13 forms.<br /><br />
-      <b>Solution:</b> one standardized system for Housekeeping teams.<br /><br />
-      <b>Reach:</b> six properties. Replacing a paid housekeeping audit tool for that functionality is estimated to have avoided about ₹1.8 lakh in subscription costs. It does not replace every capability of that product.
-    </td>
-  </tr>
-</table>
+### 02 · Hospitality Sales & Revenue Intelligence
+<sub>COLLABORATIVE PROJECT</sub>
 
-<sub>Both were developed with Claude Code and deployed through GitHub and Vercel as installable Progressive Web Apps.</sub>
+**Bring hospitality commercial performance into one view.**
 
----
+- Revenue vs target, occupancy, ADR and RevPAR with property comparisons
+- Booking analysis, lead tracking and OTA performance
 
-## Featured Public BI Projects
+`BigQuery` `SQL` `TypeScript` `Lovable`
 
-Public portfolio demonstrations, separate from the internal applications above. They use demonstration or sanitized data.
+[**Repository**](https://github.com/Nandini-Boda/Hospitality-Sales-Revenue-Intelligence-Platform) &nbsp;·&nbsp; [**Live demo**](https://hospitality-sales-revenue-intelligence.lovable.app)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Sales & Revenue Intelligence</h3>
-      Revenue vs target, occupancy, ADR, RevPAR, bookings, leads and OTA performance.<br /><br />
-      <a href="https://github.com/Nandini-Boda/Hospitality-Sales-Revenue-Intelligence-Platform">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Weekly Insight Hub</h3>
-      Weekly management reporting across Revenue, Brand, People, Property and an Executive Review.<br /><br />
-      <a href="https://github.com/Nandini-Boda/hospitality-weekly-insight-hub">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Brand Experience HQ</h3>
-      Guest review analytics on fictional demo data, with no live review-platform integration.<br /><br />
-      <a href="https://github.com/Nandini-Boda/Brand-Experience-HQ">Repository</a> &nbsp;·&nbsp; <a href="https://stay-sentiment-compass.lovable.app/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Workforce Attendance Intelligence</h3>
-      Attendance rate, department comparison and employee drill-down. BigQuery data with scheduled batch sync, not real-time.<br /><br />
-      <a href="https://github.com/Nandini-Boda/Workforce-Attendance-Intelligence-Dashboard">Repository</a> &nbsp;·&nbsp; <a href="https://hr-attendance-dashboard.lovable.app">Live demo</a>
-    </td>
-  </tr>
-</table>
+### 03 · Brand Experience HQ
+<sub>COLLABORATIVE PROJECT</sub>
 
-**SQL practice:** &nbsp;[Orders & Customers Analysis](https://github.com/Nandini-Boda/SQL-Orders-Customers-Analysis) &nbsp;·&nbsp; [Bank Loan Analysis](https://github.com/Nandini-Boda/BANK-LOAN-ANALYSIS) &nbsp;·&nbsp; [Online Sales Data](https://github.com/Nandini-Boda/SQL-ONLINE-SALES-DATA)
+**Compare guest experience across brands and properties.**
 
----
+- Ratings, sentiment visualization, feedback themes and review-linked actions
+- Demo data only: 2,000 fictional reviews, 4 brands, 14 properties, no live review sync
+
+`Lovable` `Dashboarding` `Guest experience analytics`
+
+[**Repository**](https://github.com/Nandini-Boda/Brand-Experience-HQ) &nbsp;·&nbsp; [**Live demo**](https://stay-sentiment-compass.lovable.app/)
+
+### 04 · Workforce Attendance Intelligence
+<sub>COLLABORATIVE PROJECT</sub>
+
+**Make attendance patterns visible to HR and department managers.**
+
+- Attendance rate, department and status comparisons
+- Employee-level insights and monthly history, refreshed in scheduled batches
+
+`BigQuery` `SQL` `Lovable`
+
+[**Repository**](https://github.com/Nandini-Boda/Workforce-Attendance-Intelligence-Dashboard)
+
+## Internal Business Applications
+
+> Built for day-to-day work at my employer. Private: no public demo, source code or screenshots.
+
+**F&B Consumption and Wastage Application**<br>
+Simplifies recording for kitchen teams who were not comfortable working extensively in Excel. Used across six properties by 30+ team members.
+
+**Housekeeping ERP**<br>
+Brings workflows previously spread across about 13 Google Forms into one standardized system. Deployed across six properties.
+
+Both were developed with Claude Code and deployed through GitHub and Vercel as installable Progressive Web Apps.
+
+## SQL Practice
+
+- [Orders & Customers Analysis](https://github.com/Nandini-Boda/SQL-Orders-Customers-Analysis)
+- [Bank Loan Analysis](https://github.com/Nandini-Boda/BANK-LOAN-ANALYSIS)
+- [Online Sales Data](https://github.com/Nandini-Boda/SQL-ONLINE-SALES-DATA)
 
 ## Education and Training
 
-- **B.Tech, Electronics and Communication Engineering**, RGUKT Basara, 2021 to 2025 (CGPA 8.0)
+- **B.Tech, Electronics and Communication Engineering**, RGUKT Basara, 2021–2025, CGPA 8.0
+- **Data Analyst Intern**, Elevate Labs, Jun–Jul 2025, Best Performer
 - **Data Analysis, Power BI, SQL and Excel**, United Way Hyderabad, 2025
 - **Microsoft Techsaksham**, 2024
-- **Data Analyst Intern**, Elevate Labs, June to July 2025 (Best Performer)
+
+## Currently Learning
+
+Developing Power BI · Learning Python · Strengthening SQL and data modelling · Building practical analytics and automation projects
 
 ---
 
 <div align="center">
 
-*Building the bridge between operational data, automated systems and business intelligence.*
+**I enjoy turning complex operational data into reliable reporting systems and meaningful business insights.**
 
-**Open to Data Analyst and BI Analyst roles** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nandini-boda-24414a367/) &nbsp;·&nbsp; [Portfolio](https://boda-nandini-portfolio.lovable.app/)
+[GitHub](https://github.com/Nandini-Boda) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nandini-boda-24414a367) &nbsp;·&nbsp; [Portfolio](https://boda-nandini-portfolio.lovable.app/)
 
 </div>
